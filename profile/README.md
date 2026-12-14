@@ -5,16 +5,12 @@
   </picture>
 </p>
 
-Lodia runs Kubernetes control planes as pods on a management cluster, one per tenant cluster, and worker nodes anywhere join them with `kubeadm`.
-Each control plane is one `ControlPlane` object: a set of Deployments with an etcd of its own.
+Lodia runs Kubernetes control planes as pods on one management cluster, and worker nodes anywhere join them with `kubeadm`.
+You describe a cluster in one object, a `ControlPlane`, and Lodia gives it an API server, a controller manager, a scheduler and an etcd of its own.
 
-The first release is `v0.1.0-alpha.1`.
+**[Documentation](https://docs.lodia.io/)** · [Get started](https://docs.lodia.io/getting-started/) · [Releases](https://github.com/lodia-io/lodia/releases)
 
-```sh
-helm install lodia oci://ghcr.io/lodia-io/charts/lodia --version 0.1.0-alpha.1 -n lodia-system --create-namespace
-```
-
-- [lodia](https://github.com/lodia-io/lodia): the operator and its Helm chart; [the docs](https://github.com/lodia-io/lodia/blob/main/docs/README.md) and [why it is built this way](https://github.com/lodia-io/lodia/tree/main/docs/decisions)
+- [lodia](https://github.com/lodia-io/lodia): the operator and its Helm chart, and [why it is built this way](https://github.com/lodia-io/lodia/tree/main/docs/decisions)
 - [cluster-api-provider-lodia](https://github.com/lodia-io/cluster-api-provider-lodia): the Cluster API control plane provider
 - [Contributing](https://github.com/lodia-io/lodia/blob/main/CONTRIBUTING.md), [security policy](https://github.com/lodia-io/lodia/blob/main/SECURITY.md), [code of conduct](https://github.com/lodia-io/lodia/blob/main/CODE_OF_CONDUCT.md)
 - hello@lodia.io
