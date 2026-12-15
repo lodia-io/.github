@@ -5,8 +5,9 @@
   </picture>
 </p>
 
-Lodia runs Kubernetes control planes as pods on one management cluster, and worker nodes anywhere join them with `kubeadm`.
-You describe a cluster in one object, a `ControlPlane`, and Lodia gives it an API server, a controller manager, a scheduler and an etcd of its own.
+Lodia is an open-source operator for hosted Kubernetes control planes.
+It runs each cluster's API server, controller manager, scheduler and etcd as pods on one management cluster, from one `ControlPlane` object, and worker nodes anywhere join with `kubeadm`.
+It is alpha: every release so far is a pre-release, and its API may change between two of them.
 
 **[Documentation](https://docs.lodia.io/)** · [Get started](https://docs.lodia.io/getting-started/) · [Releases](https://github.com/lodia-io/lodia/releases)
 
